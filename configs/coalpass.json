@@ -1,0 +1,15 @@
+{
+  "arch": "rtdetr_r50",
+  "initialization": "PekingU/rtdetr_r50vd",
+  "input_size": 960,
+  "steps": 20000,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "align_weight": 0.5,
+  "ema_momentum": 0.999,
+  "mode": "ewfa",
+  "eligible_only": false,
+  "mixed_precision": true,
+  "seed": 0
+}
+

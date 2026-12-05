@@ -1,0 +1,15 @@
+{
+  "arch": "fasterrcnn_r50_fpn",
+  "initialization": "coco",
+  "input_size": 960,
+  "steps": 20000,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "align_weight": 0.5,
+  "ema_momentum": 0.999,
+  "mode": "ewfa",
+  "eligible_only": true,
+  "mixed_precision": true,
+  "seed": 0
+}
+
