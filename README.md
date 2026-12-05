@@ -27,8 +27,6 @@ python -m pip install torch==2.6.0 torchvision==0.21.0 --index-url https://downl
 python -m pip install -r requirements.txt
 ```
 
-On Windows PowerShell, activate the environment with `.venv\Scripts\Activate.ps1`. CPU inference uses `test.py --device cpu` and the corresponding PyTorch wheels.
-
 The default detector configuration downloads the [RT-DETR-R50 COCO checkpoint](https://huggingface.co/PekingU/rtdetr_r50vd) on first use. The Faster R-CNN configuration uses the TorchVision COCO checkpoint. For offline RT-DETR initialization, set `initialization` to the directory containing the downloaded config and weights.
 
 Set up the official PyTorch TAPIR implementation for offline track extraction.
