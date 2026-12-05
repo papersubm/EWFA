@@ -1,4 +1,4 @@
-# Exposure-Weighted Feature Alignment
+# Exposure-Weighted Feature Alignment ([Video](https://youtu.be/c8UkeSH6gyU?si=FktKs1Tm_yuJJxwC))
 
 **Exposure-Weighted Feature Alignment for Label-Efficient Industrial Object Detection**
 
