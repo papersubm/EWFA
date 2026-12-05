@@ -41,7 +41,7 @@ curl -L https://storage.googleapis.com/dm-tapnet/tapir_checkpoint_panning.pt -o 
 
 ### CoalPass
 
-**Download** <!-- COALPASS_DOWNLOAD_URL --> [CoalPass dataset](<COALPASS_DOWNLOAD_URL>)
+**Download** <!-- COALPASS_DOWNLOAD_URL --> [CoalPass dataset](<https://drive.google.com/file/d/1nOhQpJy9ldSn2drSF7f120-e6P79ZJM-/view>)
 
 Extract the dataset under `data/coalpass/`. Use separate chronological acquisition blocks for training, normal threshold calibration and testing. Include only training blocks in the training manifest. Keep all frames of each passage together and retain a recurring physical specimen in its earliest split. For 5-, 10- or 20-passage runs, select up to three box-annotated frames from the early, middle and late portions of each passage and at most one verified sharp foreground mask per passage. Keep subsets nested across budgets for a given draw.
 
